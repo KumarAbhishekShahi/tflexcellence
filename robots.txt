@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /data/
+Disallow: /storage/
+Disallow: /contact.php
+
+Sitemap: https://excellence.thefinalleap.top/sitemap.xml
